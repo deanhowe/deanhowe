@@ -14,6 +14,7 @@ I build with **Laravel and PHP**, and lately I spend most of my time on **local-
 
 | Repo | What it is |
 |---|---|
+| [moof-agent-orchestration](https://github.com/deanhowe/moof-agent-orchestration) | Local-first coding agent scheduler in Go with an embedded SQLite queue, isolated Git worktrees, and explicit merge approval. |
 | [warrior](https://github.com/deanhowe/warrior) | Finds work that git hides from you (old shelves, stashes, unreachable commits, unmirrored repos) before you lose it. Also a Claude Code plugin with engineering-practice skills. |
 | [laravel-moof-wiip](https://github.com/deanhowe/laravel-moof-wiip) | Moof WiiP: an opinionated Laravel enhancer with multi-domain and multi-tenant support. |
 | [ml-tools](https://github.com/deanhowe/ml-tools) | Swift command-line tools for on-device ML on macOS 26: OCR, transcription, vision, sentiment, translation and more. No API keys, no network. |
